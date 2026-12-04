@@ -26,7 +26,10 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalURL} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="120x120" href="/icon-120.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <title>{title}</title>
 
     <meta property="og:type" content="website" />
@@ -46,7 +49,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
         '@context': 'https://schema.org',
         '@type': 'Organization',
         name: 'Intendant',
-        legalName: 'TVET Training Systems UK Ltd',
+        legalName: 'Intendant UK Ltd',
         url: 'https://intendant.uk',
         email: 'info@intendant.uk',
         description: 'Operations software for businesses that run on site.',
