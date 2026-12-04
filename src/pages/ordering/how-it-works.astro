@@ -99,8 +99,8 @@ const roles = [
   </section>
 
   <section class="section">
-    <div class="container how-grid" style="display:grid; grid-template-columns:minmax(320px, 1fr) 2fr; gap:64px;">
-      <aside style="position:sticky; top:96px; align-self:start;">
+    <div class="container how-grid">
+      <aside class="how-rail">
         <div class="eyebrow accent" style="margin-bottom:16px;">The five steps</div>
         <ol style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:14px;">
           {rail.map((s, i) => (
@@ -118,7 +118,7 @@ const roles = [
             <div class="meta">STEP {s.n}</div>
             <h3>{s.title}</h3>
             <p>{s.body}</p>
-            <ul style="list-style:none; padding:0; margin:14px 0 22px; display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <ul class="step-bullets">
               {s.bullets.map((b) => (
                 <li style="display:grid; grid-template-columns:16px 1fr; gap:8px; font-size:13px; color:var(--text-primary);">
                   <Icon name="check" size={14} color="var(--accent)" strokeWidth={2.5} />

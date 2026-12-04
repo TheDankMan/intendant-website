@@ -1225,7 +1225,7 @@ body.density-dense    { --pad-section: 56px; --pad-block: 20px; }
 .legal h2 { font-family: var(--font-display); font-weight: 700; font-size: 24px; text-transform: uppercase; color: var(--mw-500); margin: 40px 0 12px; }
 .legal h3 { font-weight: 700; font-size: 16px; color: var(--mw-500); margin: 24px 0 6px; }
 .legal h3 + p { margin-top: 0; }
-.legal ul { padding-left: 20px; }
+.legal ul { padding-left: 20px; list-style: disc; }
 .legal a { color: var(--mw-500); text-decoration: underline; }
 
 /* ===== Site Safety + Dashboards mocks ===== */
@@ -1294,6 +1294,6 @@ body.density-dense    { --pad-section: 56px; --pad-block: 20px; }
 }
 
 /* Wide product mocks must not stretch grid columns past the viewport on phones */
-.hero-grid > *, .modes-grid > *, .feature-row > * { min-width: 0; }
+.hero-grid > *, .modes-grid > *, .feature-row > *, .how-grid > * { min-width: 0; }
 .product-frame .inner, .mode-shot, .shot .inner { overflow: hidden; }
 @media (max-width: 600px) { .annot { display: none; } }
