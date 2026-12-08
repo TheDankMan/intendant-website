@@ -17,6 +17,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <p>The connection keeps Intendant and QuickBooks in step. Intendant reads your vendors, accounts and items from QuickBooks, and sends purchase orders, bills, invoices and payments back, so nobody has to type them in twice.</p>
 
         <h2>How to connect</h2>
+        <form id="portal-form" class="form-field" style="margin-bottom:24px;" novalidate>
+          <label for="portal-name">Your company portal address</label>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <input id="portal-name" type="text" required maxlength="63" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="yourcompany" style="flex:1 1 160px;" />
+            <span>.intendant.uk</span>
+            <button type="submit" class="btn btn-secondary">Go to sign in</button>
+          </div>
+          <p id="portal-error" class="form-error" role="alert" hidden>Use only letters, numbers and hyphens, for example midwest.</p>
+        </form>
         <ol>
           <li>Sign in to your company's Intendant portal.</li>
           <li>Open <strong>Settings &gt; Accounting</strong>.</li>
@@ -28,4 +37,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       </div>
     </div>
   </section>
+  <script>
+    const form = document.getElementById('portal-form') as HTMLFormElement;
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = (document.getElementById('portal-name') as HTMLInputElement).value.trim().toLowerCase();
+      const ok = /^[a-z0-9]([a-z0-9-]*[a-z0-9])?$/.test(name);
+      document.getElementById('portal-error')!.hidden = ok;
+      if (ok) location.href = `https://${name}.intendant.uk/`;
+    });
+  </script>
 </BaseLayout>
