@@ -1226,6 +1226,7 @@ body.density-dense    { --pad-section: 56px; --pad-block: 20px; }
 .legal h3 { font-weight: 700; font-size: 16px; color: var(--mw-500); margin: 24px 0 6px; }
 .legal h3 + p { margin-top: 0; }
 .legal ul { padding-left: 20px; list-style: disc; }
+.legal ol { padding-left: 20px; list-style: decimal; }
 .legal a { color: var(--mw-500); text-decoration: underline; }
 
 /* ===== Site Safety + Dashboards mocks ===== */
