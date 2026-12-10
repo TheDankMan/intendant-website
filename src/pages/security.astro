@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Security — Intendant" description="How Intendant protects your company's data, and the sub-processors that handle it.">
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow muted">Legal</div>
+      <h1>Security and data protection</h1>
+      <p class="lede">How we look after your company's data in the Intendant app, and who processes it for us.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="legal">
+        <h2>How your data is kept</h2>
+        <ul>
+          <li>Each company has its own separate database. One company's data is never stored alongside another's.</li>
+          <li>All traffic is encrypted in transit (HTTPS only).</li>
+          <li>The app runs on Cloudflare's network, with its database and document storage on Cloudflare.</li>
+          <li>Access inside the app is by role: your admins decide who can order, approve, receive or see accounts.</li>
+          <li>Passwords are checked against known breached passwords, and sign-ups and sign-ins are rate limited.</li>
+        </ul>
+
+        <h2>Your data is yours</h2>
+        <p>Your company owns the data it puts into Intendant. We use it only to provide and support the service, and we do not sell it or use it for advertising. When the service ends you can ask for an export within 30 days. See our <a href="/terms">terms of use</a> and <a href="/privacy">privacy notice</a>.</p>
+
+        <h2>Sub-processors</h2>
+        <p>These companies process data on our instructions to run the app:</p>
+        <ul>
+          <li><strong>Cloudflare, Inc.</strong>: hosting, database, document storage and sign-in protection.</li>
+          <li><strong>Resend</strong>: sending the app's emails (purchase orders, invites, notifications).</li>
+          <li><strong>Anthropic</strong>: reading supplier bills and delivery notes with AI. Documents are not used to train its models.</li>
+          <li><strong>Paddle</strong>: subscription billing and payment, when your company pays online.</li>
+        </ul>
+        <p>If your company connects Xero, QuickBooks or Zoho Books, records are sent to that system under your company's own account with it.</p>
+
+        <h2>Data processing agreement</h2>
+        <p>Need a data processing agreement or a security questionnaire answered? Email <a href="mailto:info@intendant.uk">info@intendant.uk</a> and we will send it.</p>
+
+        <h2>Reporting a security issue</h2>
+        <p>If you think you have found a security problem, email <a href="mailto:info@intendant.uk">info@intendant.uk</a>. Please do not test against another company's data.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
