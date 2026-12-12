@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Data Processing Agreement — Intendant" description="How Intendant UK Ltd processes personal data on behalf of the companies that use Intendant, under UK GDPR.">
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow muted">Legal</div>
+      <h1>Data Processing Agreement</h1>
+      <p class="lede">The terms under which we process personal data for your company.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="legal">
+        <p>This agreement forms part of our <a href="/terms">terms of use</a> and any signed agreement between your company and Intendant UK Ltd (company number 15877245, registered in England and Wales; registered office: 17 Harry Mortimer Way, Elworth, Sandbach, England, CW11 3AJ). It meets Article 28 of the UK GDPR. If your company has signed a separate data processing agreement with us, that one applies instead.</p>
+
+        <h2>1. Roles</h2>
+        <p>Your company is the controller of the personal data it puts into Intendant or connects to it. We are its processor. We are the controller only for the data described in our <a href="/privacy">privacy notice</a> that we use to run our own business, such as website enquiries, billing contacts and the security records of sign-ins.</p>
+
+        <h2>2. What we process</h2>
+        <ul>
+          <li><strong>Purpose:</strong> to provide Intendant to your company: ordering, receiving, supplier invoices and bills, hire, reports and the connections your company switches on.</li>
+          <li><strong>People:</strong> your company's users, and contacts at your suppliers, customers and subcontractors.</li>
+          <li><strong>Data:</strong> names, work email addresses and phone numbers, job and site details, the contents of documents your company uploads or receives (invoices, quotes, delivery notes, statements), and, if your company connects a mailbox, the sender, subject and date of messages and attachments from approved senders. We do not expect to process special category data.</li>
+          <li><strong>Duration:</strong> for as long as your company uses Intendant, then until deletion under section 8.</li>
+        </ul>
+
+        <h2>3. Instructions</h2>
+        <p>We process the data only on your company's documented instructions, which are this agreement, the terms of use and the way your company uses and sets up Intendant, unless the law requires otherwise. If so, we will tell your company first unless the law forbids it. We will tell your company if we think an instruction breaks data protection law.</p>
+
+        <h2>4. Confidentiality</h2>
+        <p>Everyone we allow to process the data is bound by a duty of confidentiality, and only staff who need access to support or run the service have it.</p>
+
+        <h2>5. Security</h2>
+        <p>We take appropriate technical and organisational measures to protect the data, including:</p>
+        <ul>
+          <li>Each customer's data is held in its own separate database, and documents are stored under the customer's own key prefix.</li>
+          <li>Every request checks the user's sign-in on our servers. Passwords are stored only as salted hashes, new passwords are checked against known breaches, and users can turn on two-step sign-in. Sign-in forms are protected against automated attacks and repeated attempts.</li>
+          <li>Data is encrypted in transit (HTTPS) and at rest by our hosting provider.</li>
+          <li>Mailbox connections ask for read-only access, never read message bodies, and only download attachments from senders your company has approved.</li>
+          <li>Connection tokens for accounting systems and mailboxes are deleted as soon as your company disconnects.</li>
+          <li>Databases are backed up twice a day, with locked copies held separately so they cannot be altered or deleted early.</li>
+        </ul>
+        <p>Our <a href="/security">security page</a> has more detail.</p>
+
+        <h2>6. Subprocessors</h2>
+        <p>Your company gives general authorisation for us to use the subprocessors on our <a href="/subprocessors">subprocessor list</a>. We will give at least 30 days' notice before adding or replacing one, and your company may object on reasonable data protection grounds. If we cannot resolve the objection, your company may end its subscription. We put written terms in place with each subprocessor that protect the data at least as well as this agreement, and we remain responsible for their work.</p>
+
+        <h2>7. International transfers</h2>
+        <p>Your company's databases and documents are stored in the European Union. Where a subprocessor processes data outside the UK or EU, we rely on UK adequacy regulations, the UK Extension to the EU–US Data Privacy Framework, or the ICO's International Data Transfer Addendum.</p>
+
+        <h2>8. Deletion at the end</h2>
+        <p>When your company stops using Intendant, it can ask us for a full export of its data. We then delete its database, documents and connection tokens, no sooner than 30 days after the export so your company can check it. Users' sign-in accounts are deleted 30 days after they are removed from their last company. Locked backup copies expire on their own schedule, as set out in our <a href="/privacy">privacy notice</a>. We keep only a minimal record that the deletion took place, and anything the law requires us to keep.</p>
+
+        <h2>9. Personal data breaches</h2>
+        <p>We will tell your company without undue delay, and in any case within 48 hours, after we become aware of a personal data breach affecting its data. We will give the information your company needs to meet its own duty to report to the ICO within 72 hours, and keep it updated as we learn more.</p>
+
+        <h2>10. Helping your company</h2>
+        <p>We will help your company, taking into account the nature of the processing, to respond to people exercising their rights, and with security, breach notification, data protection impact assessments and consultation with the ICO. If a person contacts us directly about data we hold for your company, we will pass the request on.</p>
+
+        <h2>11. Audits and information</h2>
+        <p>We will make available the information needed to show we meet this agreement, and allow and contribute to audits by your company or an auditor it appoints, on reasonable notice, no more than once a year unless a breach or regulator requires it, and subject to confidentiality.</p>
+
+        <h2>12. Liability</h2>
+        <p>Each party's liability under this agreement is subject to the limits in the <a href="/terms">terms of use</a> or your company's signed agreement.</p>
+
+        <p style="margin-top:40px; font-size:14px;">Last updated: 12 December 2026.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

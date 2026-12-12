@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Subprocessors — Intendant" description="The companies that process customer data for Intendant UK Ltd, what for, and where.">
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow muted">Legal</div>
+      <h1>Subprocessors</h1>
+      <p class="lede">The companies we use to run Intendant that may process your company's data.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="legal">
+        <p>This list forms part of our <a href="/dpa">Data Processing Agreement</a>. Intendant UK Ltd uses these subprocessors under written terms that protect your data at least as well as our own agreement with you. We will give your company at least 30 days' notice before adding or replacing one, by email to your account administrators and by updating this page.</p>
+
+        <h2>Subprocessors we use for every customer</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Company</th><th>What we use it for</th><th>Data it handles</th><th>Where</th></tr></thead>
+            <tbody>
+              <tr><td>Cloudflare, Inc.</td><td>Hosting the app, databases, document storage, security and rate limiting</td><td>All data held in Intendant</td><td>Databases and document storage in the EU. Some short-lived data, such as connection tokens, is held on Cloudflare's global network. Company based in the USA.</td></tr>
+              <tr><td>Scaleway SAS</td><td>Locked backup copies of each company's database, kept for disaster recovery</td><td>All data held in Intendant's databases</td><td>Paris, France</td></tr>
+              <tr><td>Anthropic, PBC</td><td>Reading supplier invoices, quotes and delivery notes so their details can be filled in automatically</td><td>The document, and your company name so the system can tell you apart from the supplier</td><td>USA. Anthropic does not use this data to train its models, and deletes it within 30 days.</td></tr>
+              <tr><td>Resend, Inc.</td><td>Sending emails from the app, such as orders to suppliers and notifications to users</td><td>Recipient email addresses and the email content</td><td>USA</td></tr>
+              <tr><td>Functional Software, Inc. (Sentry)</td><td>Finding and fixing errors in the app</td><td>Technical error reports. Screen recordings hide all text and images.</td><td>EU (Frankfurt)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Used only when someone chooses them</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Company</th><th>When</th><th>Data it handles</th><th>Where</th></tr></thead>
+            <tbody>
+              <tr><td>Microsoft Corporation</td><td>A user signs in with Microsoft, or your company connects a Microsoft 365 mailbox so supplier invoices arrive automatically</td><td>Sign-in: name and email. Mailbox: the sender, subject and date of messages, and attachments from senders your company has approved. We never read message bodies.</td><td>Your company's own Microsoft 365 region</td></tr>
+              <tr><td>Google LLC</td><td>A user signs in with Google</td><td>Name and email</td><td>Google's own regions</td></tr>
+              <tr><td>Xero, QuickBooks Online (Intuit), Sage or Zoho Books</td><td>Your company connects its accounting system</td><td>Suppliers, bills, purchase orders, accounts, tax codes and payments</td><td>The provider's own regions</td></tr>
+              <tr><td>Have I Been Pwned</td><td>A user sets a password, to check it has not appeared in a known breach</td><td>The first five characters of a scrambled (hashed) form of the password. Never the password, name or email.</td><td>Global</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Paddle.com Market Ltd handles subscription payments as our reseller. Your company gives its billing details to Paddle directly; we send Paddle only your company's account reference.</p>
+
+        <h2>Is my data kept in the UK?</h2>
+        <p>Not at present. Your company's databases and documents are stored by Cloudflare in the European Union, and backup copies by Scaleway in France. The UK recognises the EU as giving adequate protection, so no extra transfer safeguards are needed for these. Where a subprocessor is in the USA, we rely on the UK Extension to the EU–US Data Privacy Framework or the ICO's International Data Transfer Addendum.</p>
+
+        <p style="margin-top:40px; font-size:14px;">Last updated: 12 December 2026.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

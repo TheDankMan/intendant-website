@@ -1228,6 +1228,10 @@ body.density-dense    { --pad-section: 56px; --pad-block: 20px; }
 .legal ul { padding-left: 20px; list-style: disc; }
 .legal ol { padding-left: 20px; list-style: decimal; }
 .legal a { color: var(--mw-500); text-decoration: underline; }
+.legal .table-wrap { overflow-x: auto; margin: 12px 0 20px; }
+.legal table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.5; }
+.legal th, .legal td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border, #e5e7eb); min-width: 120px; }
+.legal th { color: var(--mw-500); font-weight: 700; }
 
 /* ===== Site Safety + Dashboards mocks ===== */
 .pf.safety { --theme-primary: #B45309; --theme-primary-dk: #92400E; --theme-primary-lt: #fffbeb; }
