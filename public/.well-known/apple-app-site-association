@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8BDU68BJ9S.uk.intendant.app"],
+        "components": [{ "/": "/api/auth/app-return", "comment": "In-app sign-in hands back to the app" }]
+      }
+    ]
+  },
+  "webcredentials": { "apps": ["8BDU68BJ9S.uk.intendant.app"] }
+}
