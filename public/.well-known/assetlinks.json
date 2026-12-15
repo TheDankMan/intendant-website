@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "uk.intendant.app",
-      "sha256_cert_fingerprints": ["PLAY_APP_SIGNING_SHA256_AFTER_FIRST_UPLOAD"]
+      "sha256_cert_fingerprints": ["A3:4C:A6:EB:6C:71:6F:A3:7E:37:10:A0:49:DC:21:7C:D2:B3:CA:7E:88:BA:57:9A:C0:8F:2C:FB:3C:FA:C5:F2", "3D:F9:7D:4C:8A:B4:0A:C9:CD:D3:C4:06:66:7E:56:6B:6A:4F:B8:20:C8:73:0F:BC:8F:D3:A4:5B:06:33:32:FB"]
     }
   }
 ]
