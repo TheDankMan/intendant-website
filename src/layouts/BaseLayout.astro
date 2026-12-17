@@ -57,7 +57,7 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     )}
   </head>
   <body>
-    <Nav currentPath={currentPath} />
+    <a class="skip-link" href="#main">Skip to content</a>$([Environment]::NewLine)    <Nav currentPath={currentPath} />
     <main id="main" tabindex="-1">
       <slot />
     </main>
