@@ -76,23 +76,28 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <h3>How long we keep it</h3>
         <p>Until you clear or change it, or an administrator removes you from your organisation's users. Emails already sent still show it. Database backups can hold it for up to 12 months.</p>
 
-        <h2>Error reports, screen recordings and timing</h2>
+        <h2>Error reports</h2>
         <h3>What we receive</h3>
-        <p>When the website or an app hits an error, we send Sentry a technical error report. We also send it two other things, for some visits only:</p>
+        <p>When something goes wrong in Intendant, on the website, in the apps or on our servers, we send an error report to Sentry, a service that collects software errors. A report holds only:</p>
         <ul>
-          <li><strong>Screen recordings.</strong> About one visit in ten is recorded, and every visit where an error happens. In the recording all text is hidden and all images are blocked.</li>
-          <li><strong>Timing.</strong> We send how long pages and requests take, with the address of the page or request (without anything after a #). This is about one visit in five on the website and apps, and one request in twenty on our servers.</li>
+          <li>the kind of error (for example "Error" or "XeroApiError"), the error's status number and our own error code where it has one;</li>
+          <li>where we can tell, the page or request it happened on, as a pattern such as <code>/orders/:id</code>;</li>
+          <li>which version of Intendant it was, and whether it was the live service or a test site;</li>
+          <li>whether our code handled the error or not;</li>
+          <li>the places in the program code where it failed (file, function, line and column). A file or function name can sometimes include the path of the page you were on;</li>
+          <li>the name and version of your browser and operating system (website and apps only);</li>
+          <li>the time, how serious the error was, and technical references (an id for the report, the software that sent it, and ids that match it to our program files).</li>
         </ul>
-        <p>We do not send your name, email address or cookies, or the content of what you send to our servers. Error reports can still pick up details by accident, for example in a page address.</p>
+        <p>We build each report from this list, and do not add the words of the error message, your name, email address, IP address, cookies, passwords or sign-in links, anything you typed or clicked, or the content of what you send to our servers. We do not send anything after a ? or # in an address. We do not send timings or usage measurements, and we do not record your screen. The full text of an error stays in our own server logs where we have them.</p>
 
         <h3>Why we use it</h3>
-        <p>To find and fix faults, and to spot pages that are slow.</p>
+        <p>To find and fix faults.</p>
 
         <h3>Who sees it</h3>
-        <p>Sentry (Functional Software, Inc.) receives it and stores it for us as our processor. Reports from the website and apps go to Sentry's servers in the EU. It is on our <a href="/subprocessors">subprocessor list</a>. We do not sell it or use it for advertising.</p>
+        <p>Sentry (Functional Software, Inc.) receives it and stores it for us as our processor. Reports from the website, the apps and our servers go to Sentry's servers in the EU. It is on our <a href="/subprocessors">subprocessor list</a>. We do not sell it or use it for advertising.</p>
 
         <h3>How long we keep it</h3>
-        <p>Sentry keeps it for up to 90 days.</p>
+        <p>Sentry keeps it for 30 days. This is the retention of Sentry's free Developer plan (see <a href="https://docs.sentry.io/security-legal-pii/security/data-retention-periods/" rel="noopener">Sentry's data retention periods</a>).</p>
 
         <h2>Connecting QuickBooks</h2>
         <p>If your company connects QuickBooks Online (made by Intuit) to Intendant, we read your vendors, accounts and items, and read and write purchase orders, bills, invoices and payments. We use this only to keep Intendant and your QuickBooks records in step for your company. We do not sell it or use it for anything else.</p>
@@ -101,7 +106,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <h2>Your rights</h2>
         <p>Under UK GDPR you can ask to see, correct or delete the personal data we hold about you, object to how we use it, or ask us to restrict it. Email <a href="mailto:privacy@intendant.uk">privacy@intendant.uk</a>. If you are unhappy with how we have handled your data you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>.</p>
 
-        <p style="margin-top:40px; font-size:14px;">Last updated: 14 December 2026.</p>
+        <p style="margin-top:40px; font-size:14px;">Last updated: 17 December 2026.</p>
       </div>
     </div>
   </section>
