@@ -37,11 +37,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <p>We take appropriate technical and organisational measures to protect the data, including:</p>
         <ul>
           <li>Each customer's data is held in its own separate database, and documents are stored under the customer's own key prefix.</li>
-          <li>Every request checks the user's sign-in on our servers. Passwords are stored only as salted hashes, new passwords are checked against known breaches, and users can turn on two-step sign-in. Sign-in forms are protected against automated attacks and repeated attempts.</li>
+          <li>Every request checks the user's sign-in on our servers. Passwords are stored only as salted hashes and new passwords are checked against known breaches. Two-step sign-in is required for everyone at newly set-up companies, and for administrators, approvers and similar roles at every company. Anyone can turn it on. Signing in with a Microsoft or Google account counts as the second step. Sign-in forms are protected against automated attacks and repeated attempts.</li>
           <li>Data is encrypted in transit (HTTPS) and at rest by our hosting provider.</li>
           <li>Mailbox connections ask for read-only access, never read message bodies, and only download attachments from senders your company has approved.</li>
           <li>Connection tokens for accounting systems and mailboxes are deleted as soon as your company disconnects.</li>
-          <li>Databases are backed up twice a day, with locked copies held separately so they cannot be altered or deleted early.</li>
+          <li>Each database is backed up once a day. Cloudflare can also rewind a database to any minute in the last 30 days. Copies of each daily backup are held off our main platform: a locked copy at Scaleway in France, which ordinary access cannot change or delete before its expiry date, and a copy on a Microsoft SharePoint site. Backup copies expire on the schedule in our <a href="/privacy#backups">privacy notice</a>.</li>
         </ul>
         <p>Our <a href="/security">security page</a> has more detail.</p>
 
@@ -49,10 +49,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <p>Your company gives general authorisation for us to use the subprocessors on our <a href="/subprocessors">subprocessor list</a>. We will give at least 30 days' notice before adding or replacing one, and your company may object on reasonable data protection grounds. If we cannot resolve the objection, your company may end its subscription. We put written terms in place with each subprocessor that protect the data at least as well as this agreement, and we remain responsible for their work.</p>
 
         <h2>7. International transfers</h2>
-        <p>Your company's databases and documents are stored in the European Union. Where a subprocessor processes data outside the UK or EU, we rely on UK adequacy regulations, the UK Extension to the EU–US Data Privacy Framework, or the ICO's International Data Transfer Addendum.</p>
+        <p>Your company's databases and documents are stored in the European Union. Backup copies of the databases are held by Scaleway in France and on a Microsoft SharePoint site, both on our <a href="/subprocessors">subprocessor list</a>. Where a subprocessor processes data outside the UK or EU, we rely on UK adequacy regulations, the UK Extension to the EU–US Data Privacy Framework, or the ICO's International Data Transfer Addendum.</p>
 
         <h2>8. Deletion at the end</h2>
-        <p>When your company stops using Intendant, it can ask us for a full export of its data. We then delete its database, documents and connection tokens, no sooner than 30 days after the export so your company can check it. Users' sign-in accounts are deleted 30 days after they are removed from their last company. Locked backup copies expire on their own schedule, as set out in our <a href="/privacy">privacy notice</a>. We keep only a minimal record that the deletion took place, and anything the law requires us to keep.</p>
+        <p>When your company stops using Intendant, it can ask us for a full export of its data. We then delete its database, documents and connection tokens, no sooner than 30 days after the export so your company can check it. If your company does not ask for an export, we delete the data 60 days after access ends. Users' sign-in accounts are deleted 30 days after they are removed from their last company. Backup copies expire on a fixed schedule, as set out in our <a href="/privacy#backups">privacy notice</a>. We keep only a minimal record that the deletion took place, and anything the law requires us to keep.</p>
 
         <h2>9. Personal data breaches</h2>
         <p>We will tell your company without undue delay, and in any case within 48 hours, after we become aware of a personal data breach affecting its data. We will give the information your company needs to meet its own duty to report to the ICO within 72 hours, and keep it updated as we learn more.</p>
@@ -66,7 +66,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <h2>12. Liability</h2>
         <p>Each party's liability under this agreement is subject to the limits in the <a href="/terms">terms of use</a> or your company's signed agreement.</p>
 
-        <p style="margin-top:40px; font-size:14px;">Last updated: 12 December 2026.</p>
+        <p style="margin-top:40px; font-size:14px;">Last updated: 17 December 2026.</p>
       </div>
     </div>
   </section>

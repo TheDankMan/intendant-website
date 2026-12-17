@@ -20,7 +20,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <p>Intendant UK Ltd (company number 15877245, registered in England and Wales; registered office: 17 Harry Mortimer Way, Elworth, Sandbach, England, CW11 3AJ) is the data controller for information collected on this website. Contact us at <a href="mailto:privacy@intendant.uk">privacy@intendant.uk</a>.</p>
 
         <h2>What we collect</h2>
-        <p>When you use the contact form we collect your name, company, work email and, if you give them, your phone number, what you are interested in, company size and your message. We do not use advertising or tracking cookies on this site.</p>
+        <p>When you use the contact form we collect your name, company, work email and, if you give them, your phone number, what you are interested in, company size and your message. We do not use advertising or tracking cookies. See <a href="#cookies">Cookies</a>.</p>
 
         <h2>Why we use it</h2>
         <p>We use these details only to reply to your enquiry and, if you ask, to arrange a call or a walkthrough of our products. Our lawful basis is our legitimate interest in responding to people who contact us. We will not add you to a mailing list or sell your details.</p>
@@ -49,10 +49,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <p>To sign you in, show who you are in the app and keep your account secure.</p>
 
         <h3>Where it is stored</h3>
-        <p>Your name and email address are stored with your account. For each signed-in session we also record the times it started and was last used, your IP address and your browser details, and we set the cookies needed to sign you in and keep you signed in. To limit repeated attempts we briefly record the IP address a sign-in comes from. This is held in the apps' databases, hosted by Cloudflare in Europe.</p>
+        <p>Your name and email address are stored with your account. For each signed-in session we also record the times it started and was last used, your IP address and your browser details, and we set the cookies needed to sign you in and keep you signed in (see <a href="#cookies">Cookies</a>). To limit repeated attempts we briefly record the IP address a sign-in comes from. This is held in the apps' databases, hosted by Cloudflare in Europe.</p>
 
         <h3>How long we keep it</h3>
-        <p>A session ends after 30 days without use and lasts no more than 90 days (7 and 30 days for administrators and other higher-access accounts). The record of an ended session may remain until it is cleared later, for example when you next sign in. Your account, with your name and email address, is deleted 30 days after you are removed from the last organisation you belong to. Your name or email may still appear on records you created, such as orders and approvals, so that they show who did what; those records are kept as long as your organisation's records are. Database backups can hold them for up to 12 months.</p>
+        <p>A session ends after 30 days without use and lasts no more than 90 days (7 and 30 days for administrators and other higher-access accounts). The record of an ended session may remain until it is cleared later, for example when you next sign in. Your account, with your name and email address, is deleted 30 days after you are removed from the last organisation you belong to. Your name or email may still appear on records you created, such as orders and approvals, so that they show who did what; those records are kept as long as your organisation's records are. Database backups can hold them for longer; see <a href="#backups">Backups</a>.</p>
 
         <h3>Who sees it</h3>
         <p>We do not sell this information or use it for advertising. It is available to your organisation, to us, and to the providers that host and run the apps for us, such as Cloudflare. To ask us to delete your details, email <a href="mailto:privacy@intendant.uk">privacy@intendant.uk</a>.</p>
@@ -65,12 +65,48 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
         <h2>Connecting QuickBooks</h2>
         <p>If your company connects QuickBooks Online (made by Intuit) to Intendant, we read your vendors, accounts and items, and read and write purchase orders, bills, invoices and payments. We use this only to keep Intendant and your QuickBooks records in step for your company. We do not sell it or use it for anything else.</p>
-        <p>Synced records are kept while your company uses Intendant and deleted when your company asks or its agreement ends, with backups cleared within 12 months. When your company disconnects QuickBooks we revoke our access tokens with Intuit and delete them. To ask us to delete QuickBooks data, email <a href="mailto:privacy@intendant.uk">privacy@intendant.uk</a>.</p>
+        <p>Synced records are kept while your company uses Intendant and deleted when your company asks or its agreement ends, with backups expiring as set out under <a href="#backups">Backups</a>. When your company disconnects QuickBooks we revoke our access tokens with Intuit and delete them. To ask us to delete QuickBooks data, email <a href="mailto:privacy@intendant.uk">privacy@intendant.uk</a>.</p>
+
+        <h2 id="cookies">Cookies</h2>
+        <p>We set only the cookies our apps need to work. We do not ask you to accept these, because the law does not require consent for cookies that are strictly necessary. None of them is used for advertising or tracking.</p>
+        <h3>This website (intendant.uk)</h3>
+        <p>This website sets no cookies. It loads its fonts from Google Fonts, so Google receives your IP address when a page loads.</p>
+        <h3>Intendant apps</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Cookie</th><th>What it does</th><th>How long it lasts</th></tr></thead>
+            <tbody>
+              <tr><td><code>__Host-intendant_session</code></td><td>Keeps you signed in</td><td>Until the session ends: 30 days without use, 90 days at most (7 and 30 days for administrators and other higher-access accounts)</td></tr>
+              <tr><td><code>__Host-intendant_mfa_trust</code></td><td>Remembers this device for two-step sign-in. Set only if you tick the box to remember it.</td><td>30 days</td></tr>
+              <tr><td><code>__Host-intendant_oauth</code></td><td>Keeps a Microsoft, Google or Apple sign-in safe while it is in progress</td><td>10 minutes</td></tr>
+              <tr><td><code>__Secure-intendant_switch</code></td><td>Keeps a switch between your companies safe while it is in progress</td><td>1 minute</td></tr>
+              <tr><td><code>d1_bm</code></td><td>Makes sure you see a change you have just saved</td><td>2 minutes</td></tr>
+              <tr><td><code>mw_xero_oauth_…</code>, <code>mw_qbo_oauth_…</code>, <code>mw_sage_oauth_…</code>, <code>mw_zoho_oauth_…</code>, <code>mw_mailbox_oauth_…</code></td><td>Keeps a connection to Xero, QuickBooks, Sage, Zoho Books or a mailbox safe while you connect it</td><td>10 minutes</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The apps also keep small settings in your browser's own storage, which is not a cookie and stays on your device. They remember things like how you last sorted a list, drafts you have not sent, and the email address of the last person who signed in on that browser, so one person never sees another's saved data.</p>
+
+        <h2 id="backups">Backups</h2>
+        <p>Each company's database is backed up once a day, at about 01:30 UTC. Backup copies are not deleted straight away, even when a company's data has been deleted. They expire on this schedule:</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Copy</th><th>Where</th><th>Kept for</th></tr></thead>
+            <tbody>
+              <tr><td>Every daily backup</td><td>Cloudflare, in the European Union</td><td>30 days</td></tr>
+              <tr><td>Every daily backup</td><td>A Microsoft SharePoint site</td><td>90 days</td></tr>
+              <tr><td>Every daily backup</td><td>Scaleway, Paris, France (locked)</td><td>35 days</td></tr>
+              <tr><td>The first backup of each month</td><td>Scaleway, Paris, France (locked)</td><td>12 months</td></tr>
+              <tr><td>The first backup of each December</td><td>Scaleway, Paris, France (locked)</td><td>7 years</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>On top of this, Cloudflare can rewind a database to any minute in the last 30 days. Locked copies cannot be changed or deleted before their expiry date by ordinary access. We do not use backups for anything except recovering from a failure. If you ask us to delete your data, it stays in these copies until they expire.</p>
 
         <h2>Your rights</h2>
         <p>Under UK GDPR you can ask to see, correct or delete the personal data we hold about you, object to how we use it, or ask us to restrict it. Email <a href="mailto:privacy@intendant.uk">privacy@intendant.uk</a>. If you are unhappy with how we have handled your data you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>.</p>
 
-        <p style="margin-top:40px; font-size:14px;">Last updated: 14 December 2026.</p>
+        <p style="margin-top:40px; font-size:14px;">Last updated: 17 December 2026.</p>
       </div>
     </div>
   </section>
