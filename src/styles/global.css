@@ -1302,3 +1302,7 @@ body.density-dense    { --pad-section: 56px; --pad-block: 20px; }
 .hero-grid > *, .modes-grid > *, .feature-row > *, .how-grid > * { min-width: 0; }
 .product-frame .inner, .mode-shot, .shot .inner { overflow: hidden; }
 @media (max-width: 600px) { .annot { display: none; } }
+
+.skip-link { position: absolute; left: 8px; top: -64px; z-index: 1000; padding: 10px 16px; background: #fff; color: #000; border-radius: 4px; font-weight: 600; }
+.skip-link:focus { top: 8px; }
+main:focus { outline: none; }
